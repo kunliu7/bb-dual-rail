@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite the accompanying paper."
+title: "BB codes on a dual-rail toric network"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Kun
+repository-code: "https://github.com/kunliu7/bb-dual-rail"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Efficient Routing of Quantum LDPC Codes on Programmable 2D Toric Architectures"
+  authors:
+    - family-names: Liu
+      given-names: Kun
+    - family-names: Tsunoda
+      given-names: Takahiro
+    - family-names: Xue
+      given-names: "Sophia H."
+    - family-names: McKinney
+      given-names: Evan
+    - family-names: Zhou
+      given-names: Zeyuan
+    - family-names: Xu
+      given-names: Shifan
+    - family-names: Schoelkopf
+      given-names: "Robert J."
+    - family-names: Ding
+      given-names: Yongshan
+  conference:
+    name: "IEEE International Conference on Quantum Computing and Engineering (QCE)"
+  year: 2026
+  url: "https://arxiv.org/abs/2604.18714"

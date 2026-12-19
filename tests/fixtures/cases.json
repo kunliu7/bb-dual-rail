@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sws_wodetv2_00",
+    "seed": 2026111700,
+    "shots": 512,
+    "errors": 236,
+    "sample_sha256": "3fa8bd47ca5976ec8ba7659e77425d741ccb98e8a32c3c584ee86a13942e4f6a"
+  },
+  {
+    "id": "sws_wodetv2_04",
+    "seed": 2026111701,
+    "shots": 512,
+    "errors": 110,
+    "sample_sha256": "e027da10b428216dc30beefdf61f316ca791cf531c5af3d86263ed533fce50ad"
+  },
+  {
+    "id": "sws_wodetv2_09",
+    "seed": 2026111702,
+    "shots": 512,
+    "errors": 60,
+    "sample_sha256": "567ea5c74282457b2d589848a42fa2bf6047cd8bae09a1e2a5f9b8ea4c669e44"
+  },
+  {
+    "id": "swsv2_00",
+    "seed": 2026111703,
+    "shots": 512,
+    "errors": 341,
+    "sample_sha256": "0b1bdd9db0c32c2514353cedfc8424da87c4879c6ca1fc1ca240447697fa87cf"
+  },
+  {
+    "id": "swsv2_04",
+    "seed": 2026111704,
+    "shots": 512,
+    "errors": 209,
+    "sample_sha256": "52b5c7af7ed2d086d49e47e756289b650c5538787b0d51b4d8643c93adc69b82"
+  },
+  {
+    "id": "swsv2_09",
+    "seed": 2026111705,
+    "shots": 512,
+    "errors": 172,
+    "sample_sha256": "87f4e314cab820a90256164c342f91e4c8aa18bbad7293220d8e3e4ded4bcfe8"
+  }
+]

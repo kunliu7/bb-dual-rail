@@ -1,0 +1,3 @@
+# Lightweight source-checkout path for python -m paper plot.
+numpy==1.26.4
+matplotlib==3.9.1

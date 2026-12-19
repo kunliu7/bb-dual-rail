@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qldpc-layout"
+version = "0.1.0"
+description = "Bivariate bicycle layouts and routing for a dual-rail toric architecture"
+requires-python = ">=3.12,<3.13"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = [
+    "qldpc==0.0.17",
+    "galois==0.4.2",
+    "matplotlib==3.9.1",
+    "numpy==1.26.4",
+    "scipy==1.14.0",
+    "stim==1.14.0",
+]
+
+[project.optional-dependencies]
+simulation = ["sinter==1.14.0", "stimbposd==0.0.1", "ldpc==0.1.53"]
+test = ["pytest==8.4.1"]
+
+[tool.setuptools.packages.find]
+include = ["qldpc_layout*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+qldpc_layout = ["data/*.csv", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 112
+
+[tool.ruff.lint]
+# l and m are the two BB polynomial periods in the paper.
+ignore = ["E741"]

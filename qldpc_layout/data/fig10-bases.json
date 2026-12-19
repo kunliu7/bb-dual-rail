@@ -1,0 +1,8 @@
+[
+  {"n": 18, "options": [[0, 2], [2, 2], [0, 1], [1, 1], [0, 2]], "max_distance_squared": 13, "grid_sha256": "ee19026a1efcafaf96412f967596afe6280e5b4660975769a26d66eb54b5b6f4"},
+  {"n": 72, "options": [[1, 4], [4, 5], [5, 2], [2, 1], [5, 3]], "max_distance_squared": 25, "grid_sha256": "3397706d2f80e2a45b707190dbdaf3d5638c3cf06742f875f2db3fd0c2f3e108"},
+  {"n": 90, "options": [[5, 0], [6, 1], [10, 0], [9, 2], [5, 2]], "max_distance_squared": 100, "grid_sha256": "52609d47189c2766a6d0d08b1eeee2c979e102b6bf05d814caead5482298a642"},
+  {"n": 108, "options": [[3, 1], [4, 4], [3, 1], [5, 2], [2, 5]], "max_distance_squared": 49, "grid_sha256": "96644a83d84729fbbff67aed19e94d4e30ddcaaa3b8eb0230726d5e674138f99"},
+  {"n": 144, "options": [[5, 1], [10, 3], [5, 1], [10, 3], [4, 2]], "max_distance_squared": 52, "grid_sha256": "672b5f81a2a504a5ca303a04d19a4104e21128295c97d562ccb520628f0e0a59"},
+  {"n": 288, "options": [[0, 7], [1, 9], [0, 7], [1, 9], [0, 6]], "max_distance_squared": 52, "grid_sha256": "6cda64a19e4b7291dc3fa0748a09c9c8891468843b238ad52e6bb4abfe8a2962"}
+]
